@@ -1,0 +1,17 @@
+C:\Users\DELL\Desktop\VisualStudio\fruitGame\fruitGame\obj\Debug\net7.0-windows\fruitGame.Form1.resources
+C:\Users\DELL\Desktop\VisualStudio\fruitGame\fruitGame\obj\Debug\net7.0-windows\fruitGame.Properties.Resources.resources
+C:\Users\DELL\Desktop\VisualStudio\fruitGame\fruitGame\obj\Debug\net7.0-windows\fruitGame.csproj.GenerateResource.cache
+C:\Users\DELL\Desktop\VisualStudio\fruitGame\fruitGame\obj\Debug\net7.0-windows\fruitGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\VisualStudio\fruitGame\fruitGame\obj\Debug\net7.0-windows\fruitGame.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\VisualStudio\fruitGame\fruitGame\obj\Debug\net7.0-windows\fruitGame.AssemblyInfo.cs
+C:\Users\DELL\Desktop\VisualStudio\fruitGame\fruitGame\obj\Debug\net7.0-windows\fruitGame.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\VisualStudio\fruitGame\fruitGame\bin\Debug\net7.0-windows\fruitGame.exe
+C:\Users\DELL\Desktop\VisualStudio\fruitGame\fruitGame\bin\Debug\net7.0-windows\fruitGame.deps.json
+C:\Users\DELL\Desktop\VisualStudio\fruitGame\fruitGame\bin\Debug\net7.0-windows\fruitGame.runtimeconfig.json
+C:\Users\DELL\Desktop\VisualStudio\fruitGame\fruitGame\bin\Debug\net7.0-windows\fruitGame.dll
+C:\Users\DELL\Desktop\VisualStudio\fruitGame\fruitGame\bin\Debug\net7.0-windows\fruitGame.pdb
+C:\Users\DELL\Desktop\VisualStudio\fruitGame\fruitGame\obj\Debug\net7.0-windows\fruitGame.dll
+C:\Users\DELL\Desktop\VisualStudio\fruitGame\fruitGame\obj\Debug\net7.0-windows\refint\fruitGame.dll
+C:\Users\DELL\Desktop\VisualStudio\fruitGame\fruitGame\obj\Debug\net7.0-windows\fruitGame.pdb
+C:\Users\DELL\Desktop\VisualStudio\fruitGame\fruitGame\obj\Debug\net7.0-windows\fruitGame.genruntimeconfig.cache
+C:\Users\DELL\Desktop\VisualStudio\fruitGame\fruitGame\obj\Debug\net7.0-windows\ref\fruitGame.dll
